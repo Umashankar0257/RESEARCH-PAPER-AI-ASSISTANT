@@ -1,0 +1,9 @@
+pip install langchain
+pip install langgraph
+pip install chromadb
+pip install sentence-transformers
+pip install pypdf
+pip install streamlit
+pip install ragas
+pip install rank_bm25
+pip install ollama
